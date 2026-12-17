@@ -2,7 +2,7 @@
 const CONFIG={
  name:"Nombre de la Empresa", logo:"" /* ruta a imagen, p. ej. "img/logo.png" */, slogan:"Eslogan provisional de la empresa",
  whatsapp:"5513698682",
- waMessage:"¡Hola! Me gustaría solicitar información sobre sus servicios de transporte y logística. Me interesa conocer sus opciones, disponibilidad y cotización. ¿Podrían brindarme más información? Gracias.",
+ waMessage:"¡Hola! Me gustaría solicitar información sobre sus servicios. ¿Podrían brindarme más información? Gracias.",
  email:"", phone:"+52 55 1369 8682", socials:[/* {label:"Facebook",url:"https://..."} */],
  t:{
   "hero.kicker":"Transporte y logística","hero.title":"Eslogan provisional de la empresa",
