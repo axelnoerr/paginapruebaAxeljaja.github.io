@@ -1302,33 +1302,40 @@ footer a:hover {
   }
 
 }
-/* Ajuste de la animación de portada en celulares */
+/* Portada adaptada a dispositivos móviles */
 
 @media (max-width: 600px) {
+
+  .hero {
+    min-height: 100svh;
+    align-items: start;
+    padding-top: 8rem;
+    padding-bottom: 16rem;
+
+    background: linear-gradient(
+      180deg,
+      #173B63 0%,
+      #397BA5 60%,
+      #789477 100%
+    );
+  }
 
   .hero-bg {
     inset: 0;
     animation: none;
+    translate: none !important;
   }
 
-  .hero-bg svg {
+  .hero-bg .hero-scene {
     position: absolute;
     bottom: 0;
-    left: 50%;
+    left: 0;
 
     width: 100%;
     height: auto;
+    aspect-ratio: 16 / 9;
 
-    transform: translateX(-50%);
-  }
-
-  .hero {
-    background: linear-gradient(
-      180deg,
-      #173B63 0%,
-      #23554B 60%,
-      #789477 100%
-    );
+    transform: none;
   }
 
   .hero::after {
@@ -1336,7 +1343,7 @@ footer a:hover {
       180deg,
       rgba(10, 30, 52, .65) 0%,
       rgba(23, 59, 99, .35) 45%,
-      transparent 85%
+      transparent 75%
     );
   }
 
