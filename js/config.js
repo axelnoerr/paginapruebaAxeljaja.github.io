@@ -1,9 +1,9 @@
 /* ============ CONFIGURACIÓN EDITABLE ============ */
 const CONFIG={
  name:"Nombre de la Empresa", logo:"" /* ruta a imagen, p. ej. "img/logo.png" */, slogan:"Eslogan provisional de la empresa",
- whatsapp:"" /* número con lada, solo dígitos, p. ej. 521XXXXXXXXXX */,
+ whatsapp:"5513698682",
  waMessage:"¡Hola! Me gustaría solicitar información sobre sus servicios de transporte y logística. Me interesa conocer sus opciones, disponibilidad y cotización. ¿Podrían brindarme más información? Gracias.",
- email:"", phone:"", socials:[/* {label:"Facebook",url:"https://..."} */],
+ email:"", phone:"+52 55 1369 8682", socials:[/* {label:"Facebook",url:"https://..."} */],
  t:{
   "hero.kicker":"Transporte y logística","hero.title":"Eslogan provisional de la empresa",
   "hero.text":"Texto provisional: describe aquí, en pocas líneas, lo que hace la empresa.",
