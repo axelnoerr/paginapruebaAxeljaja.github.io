@@ -1302,22 +1302,14 @@ footer a:hover {
   }
 
 }
-/* Portada adaptada a dispositivos móviles */
+/* Portada móvil con animación de fondo */
 
 @media (max-width: 600px) {
 
   .hero {
     min-height: 100svh;
-    align-items: start;
-    padding-top: 8rem;
-    padding-bottom: 16rem;
-
-    background: linear-gradient(
-      180deg,
-      #173B63 0%,
-      #397BA5 60%,
-      #789477 100%
-    );
+    align-items: center;
+    padding: 6rem 0 4rem;
   }
 
   .hero-bg {
@@ -1328,27 +1320,33 @@ footer a:hover {
 
   .hero-bg .hero-scene {
     position: absolute;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 
     width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
+    height: 100%;
 
     transform: none;
   }
 
+  /* Tamaño y posición del camión */
+
+  .hero-truck {
+    transform: translate(630px, 560px) scale(.60);
+  }
+
+  /* Degradado azul y verde */
+
   .hero::after {
     background: linear-gradient(
-      180deg,
-      rgba(10, 30, 52, .65) 0%,
-      rgba(23, 59, 99, .35) 45%,
-      transparent 75%
+      110deg,
+      rgba(10, 30, 52, .85) 0%,
+      rgba(23, 59, 99, .50) 45%,
+      rgba(35, 85, 75, .25) 75%,
+      rgba(121, 185, 0, .08) 100%
     );
   }
 
 }
-
 /* ==================================================
    FIN DEL ARCHIVO STYLES.CSS
    ================================================== */
