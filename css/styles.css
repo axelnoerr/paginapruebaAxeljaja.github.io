@@ -13,7 +13,7 @@
   color-scheme: light;
 
   --forest: #173B63;
-  --sage: #527D00;
+  --sage: #A5D65A;
   --blue: #0876C9;
   --blue-light: #397BA5;
   --lime: #79B900;
@@ -510,13 +510,15 @@ header.solid {
 
   background:
     linear-gradient(
-      90deg,
-      rgba(10, 30, 52, .88),
-      rgba(10, 30, 52, .35) 70%
+      110deg,
+      rgba(10, 30, 52, .92) 0%,
+      rgba(23, 59, 99, .75) 40%,
+      rgba(52, 95, 35, .60) 75%,
+      rgba(121, 185, 0, .30) 100%
     ),
     linear-gradient(
       0deg,
-      rgba(10, 30, 52, .75),
+      rgba(10, 30, 52, .65),
       transparent 45%
     );
 }
