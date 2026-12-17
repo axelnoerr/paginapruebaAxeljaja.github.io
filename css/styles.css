@@ -1302,7 +1302,45 @@ footer a:hover {
   }
 
 }
+/* Ajuste de la animación de portada en celulares */
 
+@media (max-width: 600px) {
+
+  .hero-bg {
+    inset: 0;
+    animation: none;
+  }
+
+  .hero-bg svg {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+
+    width: 100%;
+    height: auto;
+
+    transform: translateX(-50%);
+  }
+
+  .hero {
+    background: linear-gradient(
+      180deg,
+      #173B63 0%,
+      #23554B 60%,
+      #789477 100%
+    );
+  }
+
+  .hero::after {
+    background: linear-gradient(
+      180deg,
+      rgba(10, 30, 52, .65) 0%,
+      rgba(23, 59, 99, .35) 45%,
+      transparent 85%
+    );
+  }
+
+}
 
 /* ==================================================
    FIN DEL ARCHIVO STYLES.CSS
