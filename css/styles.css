@@ -1346,6 +1346,20 @@ footer a:hover {
     );
   }
 
+} 
+/* Títulos de tarjetas en modo claro */
+
+:root[data-theme="light"] .card:not(.env .card) h3 {
+  color: var(--button);
+}
+
+/* Modo automático cuando el sistema usa tema claro */
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .card:not(.env .card) h3,
+  :root[data-theme="auto"] .card:not(.env .card) h3 {
+    color: var(--button);
+  }
 }
 /* ==================================================
    FIN DEL ARCHIVO STYLES.CSS
