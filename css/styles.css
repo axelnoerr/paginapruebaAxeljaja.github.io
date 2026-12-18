@@ -1373,6 +1373,26 @@ footer a:hover {
 .hero-bg svg {
   filter: saturate(1.30) contrast(1.05);
 }
+/* Fotografías de nuestra flotilla */
+
+#fleet .slide .ph {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+#fleet .slide .ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .5s ease;
+}
+
+@media (hover: hover) {
+  #fleet .slide:hover .ph img {
+    transform: scale(1.05);
+  }
+}
 /* ==================================================
    FIN DEL ARCHIVO STYLES.CSS
    ================================================== */
