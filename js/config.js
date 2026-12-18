@@ -58,7 +58,7 @@ const CONFIG = {
     {
       name: "Unidad 1",
       cat: "Transporte de carga",
-      img: "images/flotilla/camion-1.webp",
+      img: "images/flota/camion-1.webp",
       desc: "Unidad de nuestra flotilla de transporte.",
       specs: [],
       cap: ""
@@ -66,7 +66,7 @@ const CONFIG = {
     {
       name: "Unidad 2",
       cat: "Transporte de carga",
-      img: "images/flotilla/camion-2.webp",
+      img: "images/flota/camion-2.webp",
       desc: "Unidad de nuestra flotilla de transporte.",
       specs: [],
       cap: ""
@@ -74,7 +74,7 @@ const CONFIG = {
     {
       name: "Unidad 3",
       cat: "Transporte de carga",
-      img: "images/flotilla/camion-3.webp",
+      img: "images/flota/camion-3.webp",
       desc: "Unidad de nuestra flotilla de transporte.",
       specs: [],
       cap: ""
@@ -82,7 +82,7 @@ const CONFIG = {
     {
       name: "Unidad 4",
       cat: "Transporte de carga",
-      img: "images/flotilla/camion-4.webp",
+      img: "images/flota/camion-4.webp",
       desc: "Unidad de nuestra flotilla de transporte.",
       specs: [],
       cap: ""
@@ -90,7 +90,7 @@ const CONFIG = {
     {
       name: "Unidad 5",
       cat: "Transporte de carga",
-      img: "images/flotilla/camion-5.webp",
+      img: "images/flota/camion-5.webp",
       desc: "Unidad de nuestra flotilla de transporte.",
       specs: [],
       cap: ""
